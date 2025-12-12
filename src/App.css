@@ -1,0 +1,17 @@
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  max-width: 450px;
+  padding: 24px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+h1 {
+  text-align: left;
+  margin-bottom: 20px;
+}
